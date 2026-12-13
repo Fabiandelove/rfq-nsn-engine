@@ -1,4 +1,4 @@
-services:
+﻿services:
   db:
     image: pgvector/pgvector:pg16
     container_name: rfq_nsn_postgres
@@ -16,6 +16,5 @@ services:
       interval: 5s
       timeout: 5s
       retries: 5
-
 volumes:
   pgdata:
